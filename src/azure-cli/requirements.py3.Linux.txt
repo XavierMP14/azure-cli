@@ -105,7 +105,7 @@ msrest==0.6.9
 msrestazure==0.6.2
 multidict==4.5.2
 oauthlib==3.0.1
-paramiko==2.6.0
+paramiko==5.0.0
 pbr==5.3.1
 portalocker==1.4.0
 psutil==5.6.3
@@ -124,7 +124,7 @@ scp==0.13.2
 six==1.12.0
 sshtunnel==0.1.5
 tabulate==0.8.3
-urllib3==1.25.3
+urllib3==2.7.0
 vcrpy==2.0.1
 vsts==0.1.25
 vsts-cd-manager==1.0.2
